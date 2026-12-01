@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Thiago Kenji Okada&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1591, Total Commits  (last year) : 2809, Total PRs: 1360, Total PRs Reviewed: 854, Total Issues: 202, Contributed to (last year): 13</desc>
+        <desc id="descId">Total Stars Earned: 1592, Total Commits  (last year) : 2811, Total PRs: 1360, Total PRs Reviewed: 854, Total Issues: 202, Contributed to (last year): 13</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 3.616977476203269;
+        stroke-dashoffset: 3.615326883858258;
       }
     }
   
